@@ -144,7 +144,20 @@ Below are some of the important code snippets from the project
 
 ![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/angularService3.png)
 
+**Work sharing/Module sharing between teammates.**
 
+* Sarath Krishna Manikonda : Find Recipes, Know your BMI, Authentication, Reusable Recipe with Instruction Modal, Documentation
+* Sravani Garikapati: Type of Diets, Check Nutrition by Name, Nearby Restaurants, Adding to Favorite Backend Route, Documentation
+* Vamshi Jakkula: Login Screen, Registration Screen, Calorie Budget, , New Tab in frontend for Favorites, Documentation
+
+**Any issues, blockages with the project**
+
+* Did not find the API to calculate the BMI value of a person. So, we have managed to calculate based on the formula.
+* For the Edamam Nutrition Analysis API, got the cors error.
+* Faced CORS error issue for the PUT operation that was implemented in Express.js and that got fixed by adding the below header in the server side code.
+* res.header("Access-Control-Allow-Methods","*");
+* Faced issue with the CRUD operations using Mongoose like FindOneandUpdate(), Reference Object with the user id.
+* Tried to implement the BMI api in Express.js with the help of Tensor flow but faced difficulty in training the Model.
 
 
 
