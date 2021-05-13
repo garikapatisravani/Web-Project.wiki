@@ -1,5 +1,36 @@
 **# Diet Recommendation System**
 
+**Story of the project:**
+
+* Who: Sarath is a 25-year-old student pursuing master’s at UMKC in Kansas City, MO working as a part time student developer. He spends most of his time learning new technologies and watching TV shows.
+
+* What: During the pandemic, he had put on weight due to lack of physical exercise He realized to change his food habits and require a diet plan for healthy lifestyle. Every individual need to keep a track of their diet.
+
+* Why: Due to his diet constraints, he needs to keep a track of his calorie intake. This lead to search a list of recipes that provide him the exact calorie count. By using this application, he can save a lot of time without browsing the internet. 
+
+* When: This application can be useful for getting a good dietary information for everyone depending on their diet requirements.
+
+* Where: It is not confined to any location. This application is useful to anyone who wants to follow a healthy diet.
+
+** Project Description: **
+	We are planning to develop a web application that helps the user to know the BMI value by their height and weight. Based on the entered values BMI value is calculated according to the formula and suggesting the user the amount of weight to be reduced. Along with the BMI, this application helps the user to find a suitable diet plan. This application also provides the food nutrition values based on the given calories. Based on that result, user can decide the number of calories he should consume according to the diet plan.  In the same manner user can search the food recipes. There is an option to find the nearby restaurants as well.
+
+**Tech Stack:**
+* Database: MongoDB
+* Frontend: Angular
+* Backend- web framework: Express
+* Backend-runtime environment: Node.js
+
+**Data for the project:**
+API’s used: 	
+* Edamam API – diet information
+* Spoonacular API – diet information
+* FourSquare API – restaurant locations
+
+In both Edamam and Spoonacular API’s, we get the information regarding the Nutrition Analysis, Food Database, Recipe Search.
+
+** Working Screens**
+
 **Registration Page**
 
 For the registration page, the Username, First Name, Last Name, Password and Confirm Password are required fields.
@@ -159,6 +190,6 @@ Below are some of the important code snippets from the project
 * Faced issue with the CRUD operations using Mongoose like FindOneandUpdate(), Reference Object with the user id.
 * Tried to implement the BMI api in Express.js with the help of Tensor flow but faced difficulty in training the Model.
 
+**Video & Presentation link for your project**
 
-
-
+https://drive.google.com/drive/folders/1OH-mdnkIbwD2FhkgGi56SFSGTaqrMpE_?usp=sharing
