@@ -26,11 +26,35 @@ Once the user is logged in, he/she will be able to view the dashboard which disp
 
 **Know Your BMI Screen**
 
+User can calculate their BMI value by giving the height(inches/cm) and weight(kgs/lbs.).
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/BMI.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/BMI%20Results.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/BMI%20Results%201.png)
+
+**Recipe by Ingredients**
+
+Recipe search based on the ingredients used in the preparation of the recipe. For example, if the user enters fish, milk, egg then recipes with those ingredients will be displayed.
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byIngredients.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byIngredients1.png)
+
+**Recipe by Cuisine**
+
+Recipes will be displayed based on the specifications(like chicken with less oil) and cuisine(Italian, Indian) provided by the user.
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byCusine.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byCusineResults.png)
 
 **Check Nutrition By Dish Name**
 
 User can find the amount of nutrients like carbs, protein, fat, etc. present in the dish entered.
 
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/checkbyName.png)
 
 **Nearby Restaurants with Desired Food**
 
