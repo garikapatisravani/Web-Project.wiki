@@ -1,4 +1,4 @@
-**# Diet Recommendation System**
+** Diet Recommendation System**
 
 **Story of the project:**
 
@@ -12,8 +12,8 @@
 
 * Where: It is not confined to any location. This application is useful to anyone who wants to follow a healthy diet.
 
-** Project Description: **
-	We are planning to develop a web application that helps the user to know the BMI value by their height and weight. Based on the entered values BMI value is calculated according to the formula and suggesting the user the amount of weight to be reduced. Along with the BMI, this application helps the user to find a suitable diet plan. This application also provides the food nutrition values based on the given calories. Based on that result, user can decide the number of calories he should consume according to the diet plan.  In the same manner user can search the food recipes. There is an option to find the nearby restaurants as well.
+**Project Description:**
+We are planning to develop a web application that helps the user to know the BMI value by their height and weight. Based on the entered values BMI value is calculated according to the formula and suggesting the user the amount of weight to be reduced. Along with the BMI, this application helps the user to find a suitable diet plan. This application also provides the food nutrition values based on the given calories. Based on that result, user can decide the number of calories he should consume according to the diet plan.  In the same manner user can search the food recipes. There is an option to find the nearby restaurants as well.
 
 **Tech Stack:**
 * Database: MongoDB
