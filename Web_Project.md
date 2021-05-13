@@ -1,4 +1,4 @@
-** Diet Recommendation System**
+**Diet Recommendation System**
 
 **Story of the project:**
 
@@ -29,7 +29,7 @@ API’s used:
 
 In both Edamam and Spoonacular API’s, we get the information regarding the Nutrition Analysis, Food Database, Recipe Search.
 
-** Working Screens**
+**Working Screens**
 
 **Registration Page**
 
