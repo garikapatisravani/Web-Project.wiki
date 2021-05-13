@@ -10,7 +10,7 @@ For the registration page, the Username, First Name, Last Name, Password and Con
 
 Validated all the fields using reactive forms. 
 
-![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/Register.png)
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/Validations.png)
 
 **Login Page**
 
@@ -34,6 +34,22 @@ User can calculate their BMI value by giving the height(inches/cm) and weight(kg
 
 ![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/BMI%20Results%201.png)
 
+**Find Recipes**
+
+User can search the recipes by giving the nutrients, ingredients, and cuisine.
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/findRecipes.png)
+
+**Recipe by Nutrients**
+
+Recipes will be displayed according to the quantities of the nutrients entered like fat, protein, calories, etc.
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byNutrients.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byNutrients1.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeResults.png)
+
 **Recipe by Ingredients**
 
 Recipe search based on the ingredients used in the preparation of the recipe. For example, if the user enters fish, milk, egg then recipes with those ingredients will be displayed.
@@ -41,6 +57,10 @@ Recipe search based on the ingredients used in the preparation of the recipe. Fo
 ![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byIngredients.png)
 
 ![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/byIngredients1.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeResults1.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeResults2.png)
 
 **Recipe by Cuisine**
 
@@ -75,6 +95,10 @@ User can add recipes to his favorites list so that he can access that without se
 ![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeInstructions.png)
 
 ![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeInstructions1.png)
+
+**Important Code Snippets**
+
+Below are some of the important code snippets from the project
 
 **Authentication using Passport.js**
 
