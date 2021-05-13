@@ -27,5 +27,77 @@ Once the user is logged in, he/she will be able to view the dashboard which disp
 **Know Your BMI Screen**
 
 
+**Check Nutrition By Dish Name**
+
+User can find the amount of nutrients like carbs, protein, fat, etc. present in the dish entered.
+
+
+**Nearby Restaurants with Desired Food**
+
+User can find the nearby restaurants by giving the recipe name that he would like to have in a particular place.
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/restaurants.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/restaurantsResults.png)
+
+**My Favorites**
+
+User can add recipes to his favorites list so that he can access that without searching for it.
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/favourites.png)
+
+**Detailed Recipe with Instructions**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeInstructions.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/recipeInstructions1.png)
+
+**Authentication using Passport.js**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/passportjs.png)
+
+**Login Route in Express.js**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/loginRoute.png)
+
+**Register Route**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/registerRoute.png)
+
+**Adding Recipes to Favorites**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/addFavRoute.png)
+
+**Favorites Model**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/favoriteModel.png)
+
+**User Register Model**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/registerModel.png)
+
+**MongoDB Connection Driver & Allowing Headers**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/DBConnection.png)
+
+**BMI Calculator**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/BMICode.png)
+
+**Angular Routes**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/angularRoutes.png)
+
+**Service File**
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/angularService1.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/angularService2.png)
+
+![](https://github.com/garikapatisravani/Web-Project/blob/main/screenshots/angularService3.png)
+
+
+
+
 
 
